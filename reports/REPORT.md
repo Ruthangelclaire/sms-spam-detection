@@ -1,5 +1,5 @@
 # Development of an Intelligent SMS Spam Detection System Using Natural Language Processing and Machine Learning
-Tech4Youth ML/AI Engineering Track — Capstone Project
+Tech4Youth ML/AI Engineering Track (Capstone Project)
 
 ## Abstract
 This project classifies SMS messages into spam and legitimate (ham) categories using supervised machine learning. Three classifiers were compared using TF-IDF features. Linear SVM achieved the highest validation spam F1 and was evaluated on an independent test set, achieving 98.84% accuracy and 95.16% spam F1. A Streamlit interface enables interactive classification and exploration of results.
